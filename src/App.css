@@ -1,38 +1,161 @@
-.App {
-  text-align: center;
-}
+/* ====== GLOBAL STYLE ====== */
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body {
+  background: linear-gradient(135deg, #f8f0ff, #ffe9f3);
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Container */
+.container {
+  animation: fadeIn 0.7s ease;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== INPUT STYLE ====== */
+
+.form-control {
+  border-radius: 10px;
+  border: 1.5px solid #d5b7ff;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #9f5fff;
+  box-shadow: 0 0 12px rgba(159, 95, 255, 0.4);
+}
+
+/* ====== TODO CARD ====== */
+
+.todo-card {
+  background: white;
+  border-radius: 15px;
+  padding: 18px;
+  transition: all 0.35s ease;
+  border: 1px solid #f1d8ff;
+}
+
+.todo-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(157, 30, 255, 0.18);
+}
+
+/* ====== COMPLETED STYLE ====== */
+
+.todo-completed {
+  text-decoration: line-through;
+  opacity: 0.55;
+  font-style: italic;
+}
+
+/* ====== FILTER BUTTONS WITH GRADIENT ====== */
+
+.filter-btn {
+  border-radius: 25px;
+  padding: 8px 18px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  border: none !important;
+}
+
+/* Désactivé (non sélectionné) */
+.btn-outline-primary.filter-btn {
+  background: white;
+  color: #9f5fff;
+  border: 2px solid #caa8ff !important;
+}
+
+/* Hover état désactivé */
+.btn-outline-primary.filter-btn:hover {
+  background: linear-gradient(135deg, #c77dff, #ff9bd4);
   color: white;
+  transform: scale(1.07);
+  box-shadow: 0 6px 15px rgba(180, 60, 255, 0.25);
 }
 
-.App-link {
-  color: #61dafb;
+/* ====== FILTRE ACTIF (dégradé violet → rose bébé) ====== */
+
+.btn-primary.filter-btn {
+  background: linear-gradient(135deg, #a855f7, #ff7edb);
+  border: none;
+  color: white !important;
+  box-shadow: 0 6px 15px rgba(173, 60, 255, 0.35);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.btn-primary.filter-btn:hover {
+  transform: scale(1.08);
+  background: linear-gradient(135deg, #9237ee, #ff5fc8);
+}
+
+/* ====== ACTION BUTTONS ====== */
+
+button.btn {
+  transition: all 0.25s ease;
+  border-radius: 10px;
+}
+
+button.btn:hover {
+  transform: scale(1.07);
+}
+
+/* Edit */
+.btn-warning {
+  background: #ffd580;
+  border: none;
+}
+.btn-warning:hover {
+  background: #ffca5c;
+}
+
+/* Delete */
+.btn-danger {
+  background: #ff6b8b;
+  border: none;
+}
+.btn-danger:hover {
+  background: #ff5277;
+}
+
+
+/* ===== BACKGROUND APP ===== */
+.app-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f6e8ff, #ffe7f2);
+  padding: 40px 0;
+}
+
+
+/* ===== MAIN CARD CONTAINER ===== */
+.app-card {
+  width: 100%;
+  max-width: 550px;
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(180, 100, 255, 0.18);
+  animation: fadeIn 0.6s ease;
+
+  box-shadow: 0 15px 40px rgba(145, 0, 220, 0.15);
+}
+
+
+/* ===== TITLE STYLE ===== */
+.title-modern {
+  background: linear-gradient(135deg, #542283, #ff7edb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
